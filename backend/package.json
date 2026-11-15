@@ -1,0 +1,34 @@
+{
+  "name": "cost-analysis-backend",
+  "version": "1.0.0",
+  "description": "Backend for MERN Cost Analysis Tool",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "mongo": "\"C:\\Program Files\\MongoDB\\Server\\9.0\\bin\\mongod.exe\" --dbpath ./data/db --bind_ip 127.0.0.1 --port 27017",
+    "test:db": "ts-node-dev --transpile-only src/test-db.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.15.0",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "json2csv": "^6.0.0-alpha.2",
+    "mongoose": "^8.3.4",
+    "multer": "^1.4.5-lts.1",
+    "pdfkit": "^0.14.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/multer": "^1.4.11",
+    "@types/node": "^20.12.11",
+    "@types/pdfkit": "^0.13.4",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  }
+}

@@ -75,6 +75,8 @@ CLIENT_URL=http://localhost:5173
 - To enable Google Gemini Cloud AI, generate an API key at [Google AI Studio](https://aistudio.google.com/) and paste it into `GEMINI_API_KEY`.
 - If left as default, the built-in Local Financial Intelligence Engine will automatically provide financial insights.
 
+> **Security:** Never commit `.env` files or API keys. The documented MongoDB configuration is for local development only. Use authentication, HTTPS, restricted CORS, and secure secret management before deploying to production.
+
 ---
 
 ## 🧪 Testing with Sample Data
